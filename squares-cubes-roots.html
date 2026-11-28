@@ -967,10 +967,10 @@ gtag('config', 'G-Y35DW0V4HQ');
   .edusambam-brand-mark > .c3,.edusambam-brand-mark > .c6{left:14.5px !important;}
 }
 </style>
-<link href="favicon.webp" rel="icon" type="image/webp"/>
-<link href="favicon.ico" rel="icon" sizes="any"/>
-<link href="favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
-<link href="apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="https://edusambam.com/favicon.webp" rel="icon" type="image/webp"/>
+<link href="https://edusambam.com/favicon.ico" rel="icon" sizes="any"/>
+<link href="https://edusambam.com/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://edusambam.com/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
 <style id="edusambam-menu-extra-css">
 .edusambam-mobile-menu .edusambam-menu-extra:first-of-type{
   margin-top:8px;padding-top:8px;border-top:1px solid #e5e7eb;
@@ -1207,6 +1207,62 @@ details.sn-answer p{margin:.6rem 0 0}
 @keyframes sq-p{0%,100%{transform:scale(1)}50%{transform:scale(1.3)}}
 @media (prefers-reduced-motion:reduce){.sq-l1,.sq-l2,.sq-l3,.sq-l4,.sq-lay{animation:none;opacity:1}.sq-dot{animation:none}}
 </style>
+<style id="edusambam-laptop-nav-fix">
+/* EDUSAMBAM menu on laptops and desktops. Tagline stays visible on every screen.
+   up to 1100px: each page keeps its own phone/tablet rules (not touched here).
+   1101-1365px : phone-style menu button + tagline (not enough room for 15 links + tagline).
+   1366px+     : full menu with the tagline beside the logo; menu text grows as the screen grows. */
+@media (min-width:1101px) and (max-width:1365px){
+body{padding-top:68px !important}
+.top-bar{display:none !important}
+.edusambam-nav{position:fixed !important;top:0 !important;left:0 !important;right:0 !important;width:100% !important;min-height:68px !important;padding:8px 14px !important}
+.edusambam-brand-name{font-size:1.42rem !important}
+.edusambam-brand-subtitle{font-size:.52rem !important;letter-spacing:.06em !important}
+.edusambam-search-btn{margin-left:auto !important}
+.edusambam-nav-links{display:none !important}
+.edusambam-menu-btn{display:inline-flex !important}
+}
+@media (min-width:1366px){
+.edusambam-brand{flex:0 0 auto !important;min-width:0 !important}
+.edusambam-brand-copy{display:flex !important;overflow:visible !important;min-width:0 !important}
+.edusambam-brand-subtitle{display:block !important;white-space:normal !important;overflow:visible !important;width:176px !important;max-width:176px !important;font-size:.56rem !important;line-height:1.3 !important;letter-spacing:.06em !important;margin-top:0 !important}
+.edusambam-nav-inner{gap:16px !important}
+.edusambam-nav-links{gap:8px !important;flex:0 1 auto !important;min-width:0 !important}
+.edusambam-nav-links a{font-size:12.5px !important;padding:8px 3px !important}
+.edusambam-search-btn{flex:0 0 auto !important}
+}
+@media (min-width:1480px){
+.edusambam-nav-links{gap:10px !important}
+.edusambam-nav-links a{font-size:13.2px !important}
+}
+@media (min-width:1600px){
+.edusambam-nav-inner{max-width:1560px !important}
+.edusambam-nav-links{gap:14px !important}
+.edusambam-nav-links a{font-size:14.4px !important;padding:8px 5px !important}
+}
+</style>
+<style id="edusambam-logo-circle">
+/* Round EDUSAMBAM logo in a square box (never squeezed), and the tagline wraps instead of being cut off on small screens. */
+nav img.edusambam-brand-mark{width:52px !important;height:52px !important;min-width:52px !important;max-width:none !important;flex:0 0 52px !important;object-fit:contain !important;background:none !important}
+footer img.edusambam-footer-logo{width:64px !important;height:64px !important;min-width:64px !important;max-width:none !important;object-fit:contain !important}
+@media (max-width:900px){nav img.edusambam-brand-mark{width:46px !important;height:46px !important;min-width:46px !important;flex-basis:46px !important}footer img.edusambam-footer-logo{width:56px !important;height:56px !important;min-width:56px !important}}
+@media (max-width:480px){nav img.edusambam-brand-mark{width:44px !important;height:44px !important;min-width:44px !important;flex-basis:44px !important}}
+@media (max-width:1100px){
+.edusambam-brand-subtitle{white-space:normal !important;overflow:visible !important;text-overflow:clip !important;max-width:none !important;word-break:normal !important}
+.edusambam-brand-copy{overflow:visible !important;min-width:0 !important}
+.edusambam-brand{flex:0 1 auto !important;min-width:0 !important}
+.edusambam-nav-inner{min-width:0 !important}
+}
+</style>
+<style id="edusambam-footer-gutter-fix">
+/* Footer content centred on laptops and desktops, with an even gutter on phones (text left-aligned). */
+.edusambam-unified-footer .footer-top,
+.edusambam-unified-footer .footer-bottom{width:min(1180px,calc(100% - 56px)) !important;max-width:1180px !important;margin-left:auto !important;margin-right:auto !important}
+@media (max-width:600px){
+.edusambam-unified-footer .footer-top,
+.edusambam-unified-footer .footer-bottom{width:calc(100% - 28px) !important;margin-left:auto !important;margin-right:auto !important;padding-left:0 !important;padding-right:0 !important}
+}
+</style>
 </head>
 <body id="top">
 <!-- TOP BAR -->
@@ -1220,7 +1276,7 @@ details.sn-answer p{margin:.6rem 0 0}
 <nav aria-label="Primary navigation" class="edusambam-nav">
 <div class="edusambam-nav-inner">
 <a aria-label="EDUSAMBAM home" class="edusambam-brand" href="index.html">
-<img alt="EDUSAMBAM" class="edusambam-brand-mark" src="logo-icon-full.png" style="width:auto;height:56px;max-width:220px;object-fit:contain;background:none;border-radius:0;flex-basis:auto;"/>
+<img alt="EDUSAMBAM" class="edusambam-brand-mark" src="https://edusambam.com/logo-icon-full.png" style="width:auto;height:56px;max-width:220px;object-fit:contain;background:none;border-radius:0;flex-basis:auto;"/>
 <span class="edusambam-brand-copy">
 <span class="edusambam-brand-subtitle">AN EDUCATIONAL RESOURCE AND ASSESSMENT PLATFORM</span>
 </span>
@@ -1290,9 +1346,9 @@ details.sn-answer p{margin:.6rem 0 0}
 </div>
 
 <div class="diagram-box">
-<svg viewBox="0 0 360 230" role="img" aria-labelledby="sq1t sq1d" xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, Arial, sans-serif">
+<svg viewBox="0 0 360 230" role="img" aria-labelledby="sq1t sq1desc" xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, Arial, sans-serif">
 <title id="sq1t">A 4 by 4 square built from odd numbers of dots</title>
-<desc id="sq1d">Sixteen dots in a 4 by 4 square, coloured in L-shaped layers of 1, 3, 5 and 7 dots. 1 plus 3 plus 5 plus 7 equals 16, which is 4 squared.</desc>
+<desc id="sq1desc">Sixteen dots in a 4 by 4 square, coloured in L-shaped layers of 1, 3, 5 and 7 dots. 1 plus 3 plus 5 plus 7 equals 16, which is 4 squared.</desc>
 <g class="sq-l1" fill="#8B0000"><circle cx="150" cy="40" r="11"/></g>
 <g class="sq-l2" fill="#06244a"><circle cx="190" cy="40" r="11"/><circle cx="190" cy="80" r="11"/><circle cx="150" cy="80" r="11"/></g>
 <g class="sq-l3" fill="#B8963E"><circle cx="230" cy="40" r="11"/><circle cx="230" cy="80" r="11"/><circle cx="230" cy="120" r="11"/><circle cx="190" cy="120" r="11"/><circle cx="150" cy="120" r="11"/></g>
@@ -1342,9 +1398,9 @@ details.sn-answer p{margin:.6rem 0 0}
 <p>Most numbers are not perfect squares, and their square roots are <strong>irrational</strong>, a concept covered fully in our <a href="number-systems.html">Number Systems</a> article. Even without a calculator, you can estimate one by bracketing it between two perfect squares.</p>
 
 <div class="diagram-box">
-<svg viewBox="0 0 360 150" role="img" aria-labelledby="sq2t sq2d" xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, Arial, sans-serif">
+<svg viewBox="0 0 360 150" role="img" aria-labelledby="sq2t sq2desc" xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, Arial, sans-serif">
 <title id="sq2t">Square root of 50 between 7 and 8</title>
-<desc id="sq2d">A number line from 6 to 9. The root of 50 is just above 7, about 7.07, and the root of 60 is about 7.75.</desc>
+<desc id="sq2desc">A number line from 6 to 9. The root of 50 is just above 7, about 7.07, and the root of 60 is about 7.75.</desc>
 <text x="180" y="22" text-anchor="middle" font-size="13" fill="#06244a" font-weight="700">Bracketing a square root</text>
 <line x1="30" y1="80" x2="340" y2="80" stroke="#06244a" stroke-width="2.5"/>
 <g stroke="#06244a" stroke-width="2"><line x1="40" y1="72" x2="40" y2="88"/><line x1="140" y1="72" x2="140" y2="88"/><line x1="240" y1="72" x2="240" y2="88"/><line x1="340" y1="72" x2="340" y2="88"/></g>
@@ -1396,9 +1452,9 @@ details.sn-answer p{margin:.6rem 0 0}
 </div>
 
 <div class="diagram-box">
-<svg viewBox="0 0 360 190" role="img" aria-labelledby="sq3t sq3d" xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, Arial, sans-serif">
+<svg viewBox="0 0 360 190" role="img" aria-labelledby="sq3t sq3desc" xmlns="http://www.w3.org/2000/svg" font-family="Source Sans 3, Arial, sans-serif">
 <title id="sq3t">A 3 by 3 by 3 cube made of three layers</title>
-<desc id="sq3d">Three layers, each a 3 by 3 grid of 9 small cubes. Nine plus nine plus nine equals 27, which is 3 cubed.</desc>
+<desc id="sq3desc">Three layers, each a 3 by 3 grid of 9 small cubes. Nine plus nine plus nine equals 27, which is 3 cubed.</desc>
 <text x="180" y="20" text-anchor="middle" font-size="13" fill="#06244a" font-weight="700">3³ is three layers of 3 × 3</text>
 <g class="sq-lay sq-y1"><rect x="20" y="40" width="96" height="96" fill="#E8D49A" stroke="#06244a" stroke-width="2"/>
 <g stroke="#06244a" stroke-width="1"><line x1="52" y1="40" x2="52" y2="136"/><line x1="84" y1="40" x2="84" y2="136"/><line x1="20" y1="72" x2="116" y2="72"/><line x1="20" y1="104" x2="116" y2="104"/></g></g>
@@ -1987,7 +2043,7 @@ details.sn-answer p{margin:.6rem 0 0}
 <div class="footer-brand">
 <div class="edusambam-footer-brand-row">
 <a aria-label="EDUSAMBAM home" class="edusambam-footer-logo-link" href="index.html">
-<img alt="EDUSAMBAM" class="edusambam-brand-mark edusambam-footer-logo" src="logo-icon-full-white.png" style="width:auto;height:64px;max-width:240px;object-fit:contain;background:none;border-radius:0;"/>
+<img alt="EDUSAMBAM" class="edusambam-brand-mark edusambam-footer-logo" src="https://edusambam.com/logo-icon-full-white.png" style="width:auto;height:64px;max-width:240px;object-fit:contain;background:none;border-radius:0;"/>
 </a>
 </div>
 <p class="edusambam-footer-statement">AN EDUCATIONAL RESOURCE AND ASSESSMENT PLATFORM</p>

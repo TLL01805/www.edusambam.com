@@ -14,64 +14,540 @@ gtag('config', 'G-Y35DW0V4HQ');
 <title>How to Identify Blood Groups | EDUSAMBAM</title>
 <meta name="description" content="Test blood with anti-A, anti-B and anti-D, read the clumping, name the blood group and choose safe donors in this free biology activity."/>
 <link href="https://edusambam.com/blood-group-identification.html" rel="canonical"/>
-<link href="favicon.webp" rel="icon" type="image/webp"/>
-<link href="favicon.ico" rel="icon" sizes="any"/>
-<link href="favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
-<link href="apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="https://edusambam.com/favicon.webp" rel="icon" type="image/webp"/>
+<link href="https://edusambam.com/favicon.ico" rel="icon" sizes="any"/>
+<link href="https://edusambam.com/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://edusambam.com/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
 
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Source+Sans+3:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
-:root{--bg:#12305c;--deep:#12305c;--panel:#1a3f78;--line:#3f6296;--gold:#c9a24b;--ivory:#fff;--mut:#c8d4e6;--ink:#12305c;--ok:#5fcf8f;--no:#ff8b7a}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ivory);font:17px/1.6 "Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:20px 16px 40px}
-main{max-width:660px;margin:0 auto}
-.brand{color:var(--gold);font-weight:700;letter-spacing:.04em;font-size:15px;margin:0 0 4px}
-h1{font-size:2rem;line-height:1.15;margin:0 0 14px}
-p{margin:0 0 12px;color:var(--mut)}
-p b,li b{color:var(--ivory)}
-.rule{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:0 0 14px;font-weight:700}
-.rule span{color:var(--gold)}
-ol.glance{margin:0 0 22px;padding-left:22px;color:var(--mut)}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
-#steps{list-style:none;display:flex;gap:8px;margin:0 0 12px;padding:0}
-#steps li{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:700}
-#steps li.d{background:var(--gold);border-color:var(--gold);color:var(--ink)}
-#steps li.o{border-color:var(--gold);color:var(--gold)}
-h2{font-size:1.25rem;margin:0 0 4px}
-svg{display:block;width:100%;height:auto;background:var(--deep);border-radius:8px}
-.tp{cursor:pointer}
-.tp:focus-visible,.well:focus-visible{outline:3px solid var(--gold)}
-.well{cursor:pointer}
-.cap{font-size:11px;fill:#fff}
-#fb{min-height:3.4em;margin:10px 0 0;color:var(--ivory)}
-button{font:inherit;font-weight:700;border-radius:999px;border:2px solid var(--gold);background:var(--gold);color:var(--ink);padding:9px 20px;cursor:pointer}
-button.ghost{background:none;color:var(--gold)}
-button:disabled{opacity:.4;cursor:not-allowed}
-button:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0}
-.row span{min-width:64px;font-weight:700}
-.opts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
-.opts button,.row button.t{background:var(--deep);color:var(--ivory);border-color:var(--line)}
-.opts button.ok{border-color:var(--ok);color:var(--ok)}
-.t[aria-pressed=true],.opts button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
-.nav{display:flex;justify-content:space-between;margin-top:16px}
-.ans{background:var(--deep);border:2px solid var(--gold);border-radius:8px;padding:12px;margin-top:12px}
-.ans p{color:var(--ivory);margin:0 0 4px}
-.tb{width:100%;border-collapse:collapse;font-size:.95rem;margin:8px 0}
-.tb th,.tb td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left}
-[hidden]{display:none!important}
-footer{margin-top:22px;text-align:center;color:var(--mut);font-size:.95rem}
-footer a{color:var(--gold)}
-
-.know{margin-top:18px}.know h2{margin:14px 0 6px}.know h2:first-child{margin-top:0}
-.know ul{margin:0 0 12px;padding-left:20px;color:var(--mut)}.know li{margin-bottom:6px}
-.know table{width:100%;border-collapse:collapse;margin:0 0 12px;font-size:.92rem}
-.know th,.know td{border:1px solid var(--line);padding:6px 8px;text-align:left;color:var(--mut)}
-.know th{color:var(--ivory)}
-.know details{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:0 0 8px;background:var(--deep)}
-.know summary{cursor:pointer;font-weight:700;color:var(--ivory)}
-.know details p{margin:8px 0 0}
-.upd{font-size:.9rem;margin:14px 0 0}
+.edu-app{--bg:#12305c;--deep:#12305c;--panel:#1a3f78;--line:#3f6296;--gold:#c9a24b;--ivory:#fff;--mut:#c8d4e6;--ink:#12305c;--ok:#5fcf8f;--no:#ff8b7a}
+.edu-app, .edu-app *{box-sizing:border-box}
+.edu-app{margin:0;background:var(--bg);color:var(--ivory);font:17px/1.6 "Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:20px 16px 40px}
+.edu-app main{max-width:660px;margin:0 auto}
+.edu-app .brand{color:var(--gold);font-weight:700;letter-spacing:.04em;font-size:15px;margin:0 0 4px}
+.edu-app h1{font-size:2rem;line-height:1.15;margin:0 0 14px}
+.edu-app p{margin:0 0 12px;color:var(--mut)}
+.edu-app p b, .edu-app li b{color:var(--ivory)}
+.edu-app .rule{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:0 0 14px;font-weight:700}
+.edu-app .rule span{color:var(--gold)}
+.edu-app ol.glance{margin:0 0 22px;padding-left:22px;color:var(--mut)}
+.edu-app .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.edu-app #steps{list-style:none;display:flex;gap:8px;margin:0 0 12px;padding:0}
+.edu-app #steps li{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:700}
+.edu-app #steps li.d{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.edu-app #steps li.o{border-color:var(--gold);color:var(--gold)}
+.edu-app h2{font-size:1.25rem;margin:0 0 4px}
+.edu-app svg{display:block;width:100%;height:auto;background:var(--deep);border-radius:8px}
+.edu-app .tp{cursor:pointer}
+.edu-app .tp:focus-visible, .edu-app .well:focus-visible{outline:3px solid var(--gold)}
+.edu-app .well{cursor:pointer}
+.edu-app .cap{font-size:11px;fill:#fff}
+.edu-app #fb{min-height:3.4em;margin:10px 0 0;color:var(--ivory)}
+.edu-app button{font:inherit;font-weight:700;border-radius:999px;border:2px solid var(--gold);background:var(--gold);color:var(--ink);padding:9px 20px;cursor:pointer}
+.edu-app button.ghost{background:none;color:var(--gold)}
+.edu-app button:disabled{opacity:.4;cursor:not-allowed}
+.edu-app button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.edu-app .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0}
+.edu-app .row span{min-width:64px;font-weight:700}
+.edu-app .opts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.edu-app .opts button, .edu-app .row button.t{background:var(--deep);color:var(--ivory);border-color:var(--line)}
+.edu-app .opts button.ok{border-color:var(--ok);color:var(--ok)}
+.edu-app .t[aria-pressed=true], .edu-app .opts button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+.edu-app .nav{display:flex;justify-content:space-between;margin-top:16px}
+.edu-app .ans{background:var(--deep);border:2px solid var(--gold);border-radius:8px;padding:12px;margin-top:12px}
+.edu-app .ans p{color:var(--ivory);margin:0 0 4px}
+.edu-app .tb{width:100%;border-collapse:collapse;font-size:.95rem;margin:8px 0}
+.edu-app .tb th, .edu-app .tb td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left}
+.edu-app [hidden]{display:none!important}
+.edu-app footer{margin-top:22px;text-align:center;color:var(--mut);font-size:.95rem}
+.edu-app footer a{color:var(--gold)}
+.edu-app .know{margin-top:18px}
+.edu-app .know h2{margin:14px 0 6px}
+.edu-app .know h2:first-child{margin-top:0}
+.edu-app .know ul{margin:0 0 12px;padding-left:20px;color:var(--mut)}
+.edu-app .know li{margin-bottom:6px}
+.edu-app .know table{width:100%;border-collapse:collapse;margin:0 0 12px;font-size:.92rem}
+.edu-app .know th, .edu-app .know td{border:1px solid var(--line);padding:6px 8px;text-align:left;color:var(--mut)}
+.edu-app .know th{color:var(--ivory)}
+.edu-app .know details{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:0 0 8px;background:var(--deep)}
+.edu-app .know summary{cursor:pointer;font-weight:700;color:var(--ivory)}
+.edu-app .know details p{margin:8px 0 0}
+.edu-app .upd{font-size:.9rem;margin:14px 0 0}
 </style>
+<style id="edusambam-activity-chrome-base">
+html{scroll-behavior:smooth;box-sizing:border-box;max-width:100%;overflow-x:hidden}
+body{margin:0;background:#fff;border:3px solid #d4a017;box-sizing:border-box;min-height:100vh;max-width:100%;min-width:0;overflow-x:hidden}
+.edu-chrome{display:contents;--red:       #8B0000;     --red-mid:   #A50000;     --red-lt:    #F9F0F0;     --navy:      #06244a;     --navy-mid:  #1C3151;     --gold:      #B8963E;     --gold-lt:   #F5EDD6;     --cream:     #FAF8F4;     --white:     #FFFFFF;     --ink:       #1A1A1A;     --slate:     #4A4A4A;     --muted:     #767676;     --border:    #D8D0C8;     --border-lt: #EDE8E0;     --radius:    4px; font-family:'Source Sans 3',sans-serif;font-weight:400;font-size:16px;color:var(--ink);line-height:1.7}
+:where(.edu-chrome), :where(.edu-chrome) *, :where(.edu-chrome) *::before, :where(.edu-chrome) *::after{box-sizing: border-box; margin: 0; padding: 0;}
+.top-bar{background: var(--navy);
+    padding: 0.45rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;}
+.top-bar p{font-size: 0.78rem;
+    color: rgba(255,255,255,0.6);
+    letter-spacing: 0.03em;}
+.top-bar-links{display: flex; gap: 1.5rem; list-style: none;}
+.top-bar-links a{font-size: 0.78rem;
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    letter-spacing: 0.03em;
+    transition: color 0.2s;}
+.top-bar-links a:hover{color: white;}
+:where(.edu-chrome) nav{position: sticky; top: 0; z-index: 200;
+    background: rgba(255,255,255,.97);
+    border-bottom: 3px solid var(--gold);
+    padding: 0 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+    box-shadow: 0 2px 12px rgba(8,47,99,0.08);}
+.breadcrumb{font-size: 0.78rem;
+    color: rgba(255,255,255,0.45);
+    margin-bottom: 1.1rem;
+    letter-spacing: 0.02em;}
+.breadcrumb a{color: rgba(255,255,255,0.6); text-decoration: none;}
+.breadcrumb a:hover{color: var(--gold);}
+@media (max-width: 680px){.top-bar{display: none;}:where(.edu-chrome) nav{padding: 0 1rem;
+      height: 68px;
+      border-bottom-width: 2px;}.footer-top{grid-template-columns: 1fr; gap: 2rem; padding: 2rem 1.25rem;}:where(.edu-chrome) footer{padding: 2rem 1.25rem 0;}}
+:where(.edu-chrome) footer{background: var(--navy); padding: 3.5rem 3rem 0;}
+.footer-top{display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 2.5rem;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);}
+.footer-brand-name{font-family: 'EB Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;}
+.footer-brand-name span{color: var(--red);}
+.footer-desc{color: rgba(255,255,255,0.45); font-size: 0.9rem; margin-top: 0.8rem; max-width: 320px;}
+.footer-col h4{font-family: 'EB Garamond', serif;
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    font-weight: 600;}
+.footer-col ul{list-style: none;}
+.footer-col li{margin-bottom: 0.7rem;}
+.footer-col a{color: rgba(255,255,255,0.45);
+    text-decoration: none;
+    font-size: 0.88rem;
+    transition: color 0.2s;}
+.footer-col a:hover{color: var(--gold);}
+.footer-bottom{max-width: 1280px;
+    margin: 0 auto;
+    padding: 1.5rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;}
+.footer-bottom p{color: rgba(255,255,255,0.35); font-size: 0.8rem;}
+.footer-bottom-links{display: flex; gap: 1.3rem; list-style: none;}
+.footer-bottom-links a{color: rgba(255,255,255,0.35); text-decoration: none; font-size: 0.8rem;}
+.footer-bottom-links a:hover{color: rgba(255,255,255,0.6);}
+@media (max-width: 900px){.footer-top{grid-template-columns: 1fr 1fr;}:where(.edu-chrome) footer{padding: 2rem 1.25rem 0;}}
+
+.edu-app .breadcrumb{max-width:660px;margin:0 auto 14px;font-size:.78rem;line-height:1.5}
+</style>
+<style id="edusambam-unified-nav-css">
+/* EDUSAMBAM unified navigation */
+.edusambam-nav{
+  position:sticky;top:0;z-index:10000;
+  min-height:72px;box-sizing:border-box;
+  display:flex;align-items:center;
+  padding:10px 20px;
+  background:#fff;border-bottom:1px solid #e5e7eb;
+  font-family:inherit;
+}
+.edusambam-nav-inner{
+  width:100%;max-width:1400px;margin:0 auto;
+  display:flex;align-items:center;gap:18px;min-width:0;
+}
+.edusambam-brand{
+  display:flex;align-items:center;gap:10px;min-width:0;
+  text-decoration:none;color:#0b3b66;flex:0 1 auto;
+}
+.edusambam-brand-copy{display:flex;flex-direction:column;line-height:1;min-width:0;overflow:hidden}
+.edusambam-brand-name{
+  font-family:"EB Garamond",Georgia,serif;
+  font-size:1.6rem;font-weight:600;letter-spacing:.01em;
+  color:#0b3b66;white-space:nowrap;
+}
+.edusambam-brand-subtitle{
+  margin-top:4px;
+  font-size:.62rem;font-weight:600;letter-spacing:.08em;
+  color:#64748b;white-space:nowrap;
+}
+.edusambam-nav-links{
+  display:flex;align-items:center;gap:14px;margin-left:auto;
+  list-style:none;padding:0;margin-top:0;margin-bottom:0;
+}
+.edusambam-nav-links a{
+  color:#334155;text-decoration:none;font-size:.9rem;
+  padding:8px 5px;border-radius:7px;white-space:nowrap;
+}
+.edusambam-nav-links a:hover,.edusambam-nav-links a:focus-visible{
+  color:#0b3b66;background:#f3f6f9;outline:none;
+}
+.edusambam-search-btn,.edusambam-menu-btn{
+  appearance:none;border:1px solid #d8dee6;background:#fff;
+  color:#0b3b66;border-radius:9px;min-width:40px;height:40px;
+  display:inline-flex;align-items:center;justify-content:center;
+  cursor:pointer;font-size:1.15rem;flex:0 0 auto;
+}
+.edusambam-search-btn:hover,.edusambam-menu-btn:hover,
+.edusambam-search-btn:focus-visible,.edusambam-menu-btn:focus-visible{
+  background:#f3f6f9;border-color:#b9c6d4;outline:2px solid rgba(214,162,58,.35);
+  outline-offset:2px;
+}
+.edusambam-menu-btn{display:none;font-size:1.2rem}
+.edusambam-mobile-menu{
+  display:none;position:fixed;top:72px;left:0;right:0;
+  z-index:9999;background:#fff;border-bottom:1px solid #e5e7eb;
+  box-shadow:0 8px 24px rgba(15,23,42,.12);
+  max-height:calc(100vh - 72px);overflow:auto;
+}
+.edusambam-mobile-menu.open{display:block}
+.edusambam-mobile-menu ul{list-style:none;margin:0;padding:10px 16px 16px}
+.edusambam-mobile-menu a{
+  display:block;padding:12px 10px;color:#0b3b66;text-decoration:none;
+  border-radius:8px;font-size:.98rem;
+}
+.edusambam-mobile-menu a:hover,.edusambam-mobile-menu a:focus-visible{
+  background:#f3f6f9;outline:none;
+}
+.edusambam-search-panel{
+  display:none;position:fixed;top:72px;left:0;right:0;z-index:9998;
+  background:#fff;border-bottom:1px solid #e5e7eb;
+  box-shadow:0 8px 24px rgba(15,23,42,.10);padding:12px 16px;
+}
+.edusambam-search-panel.open{display:block}
+.edusambam-search-wrap{max-width:900px;margin:0 auto;position:relative}
+.edusambam-search-input{
+  width:100%;box-sizing:border-box;padding:12px 14px;
+  border:1px solid #cbd5e1;border-radius:9px;font-size:1rem;
+}
+.edusambam-search-results{margin-top:8px;max-height:50vh;overflow:auto}
+.edusambam-search-results a{
+  display:block;padding:9px 10px;border-radius:7px;color:#0b3b66;text-decoration:none;
+}
+.edusambam-search-results a:hover{background:#f3f6f9}
+@media (max-width:1400px){
+  .edusambam-nav-links{gap:8px}
+  .edusambam-nav-links a{font-size:.84rem;padding-inline:3px}
+}
+@media (max-width:1190px){
+  .edusambam-nav{min-height:68px;padding:8px 14px}
+  .edusambam-brand-mark{width:44px;height:44px;flex-basis:44px}
+  .edusambam-brand-mark span{width:12px;height:12px}
+  .edusambam-brand-mark .c3,.edusambam-brand-mark .c6{left:16px}
+  .edusambam-brand-name{font-size:1.42rem}
+  .edusambam-brand-subtitle{font-size:.52rem;letter-spacing:.06em}
+  .edusambam-nav-links{display:none}
+  .edusambam-menu-btn{display:inline-flex}
+  .edusambam-search-btn{margin-left:auto}
+  .edusambam-mobile-menu{top:68px;max-height:calc(100vh - 68px)}
+  .edusambam-search-panel{top:68px}
+}
+@media (max-width:480px){
+  .edusambam-nav-inner{gap:8px}
+  .edusambam-brand{gap:7px}
+  .edusambam-brand-mark{width:40px;height:40px;flex-basis:40px}
+  .edusambam-brand-mark span{width:11px;height:11px}
+  .edusambam-brand-mark .c3,.edusambam-brand-mark .c6{left:14.5px}
+  .edusambam-brand-name{font-size:1.28rem}
+  .edusambam-brand-subtitle{font-size:.46rem;letter-spacing:.045em}
+  .edusambam-search-btn,.edusambam-menu-btn{min-width:38px;height:38px}
+}
+</style>
+<style id="edusambam-new-article-mobile-fixed-nav">
+/* New EDUSAMBAM article: keep the approved mobile header continuously available while scrolling. */
+@media (max-width:1100px){
+  body{padding-top:68px !important;}
+  .edusambam-nav{position:fixed !important;top:0 !important;left:0 !important;right:0 !important;width:100% !important;}
+  .top-bar{display:none !important;}
+}
+</style>
+<style id="edusambam-logo-visibility-fix">
+/* EDUSAMBAM logo visibility fix */
+.edusambam-brand-mark{
+  position:relative !important;
+  display:inline-block !important;
+  width:48px !important;
+  height:48px !important;
+  min-width:48px !important;
+  flex:0 0 48px !important;
+  overflow:visible !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+.edusambam-brand-mark > span{
+  position:absolute !important;
+  display:block !important;
+  width:13px !important;
+  height:13px !important;
+  min-width:13px !important;
+  min-height:13px !important;
+  padding:0 !important;
+  margin:0 !important;
+  border:0 !important;
+  border-radius:50% !important;
+  opacity:1 !important;
+  visibility:visible !important;
+  box-sizing:border-box !important;
+}
+.edusambam-brand-mark > .c1{left:0 !important;top:0 !important;background:#0b3b66 !important;}
+.edusambam-brand-mark > .c2{right:0 !important;top:0 !important;background:#0b3b66 !important;}
+.edusambam-brand-mark > .c3{left:17.5px !important;top:8px !important;background:#d6a23a !important;}
+.edusambam-brand-mark > .c4{left:0 !important;bottom:0 !important;background:#0b3b66 !important;}
+.edusambam-brand-mark > .c5{right:0 !important;bottom:0 !important;background:#0b3b66 !important;}
+.edusambam-brand-mark > .c6{left:17.5px !important;bottom:8px !important;background:#d6a23a !important;}
+
+@media (max-width:1100px){
+  .edusambam-brand-mark{
+    width:44px !important;height:44px !important;min-width:44px !important;flex-basis:44px !important;
+  }
+  .edusambam-brand-mark > span{
+    width:12px !important;height:12px !important;min-width:12px !important;min-height:12px !important;
+  }
+  .edusambam-brand-mark > .c3,.edusambam-brand-mark > .c6{left:16px !important;}
+}
+@media (max-width:480px){
+  .edusambam-brand-mark{
+    width:40px !important;height:40px !important;min-width:40px !important;flex-basis:40px !important;
+  }
+  .edusambam-brand-mark > span{
+    width:11px !important;height:11px !important;min-width:11px !important;min-height:11px !important;
+  }
+  .edusambam-brand-mark > .c3,.edusambam-brand-mark > .c6{left:14.5px !important;}
+}
+</style>
+<style id="edusambam-menu-extra-css">
+.edusambam-mobile-menu .edusambam-menu-extra:first-of-type{
+  margin-top:8px;padding-top:8px;border-top:1px solid #e5e7eb;
+}
+.edusambam-mobile-menu .edusambam-menu-extra a{
+  font-weight:600;
+}
+</style>
+<style id="edusambam-article-footer-theme">
+.edusambam-article-footer{
+  background:linear-gradient(135deg,#06244a,#0b4ea2)!important;
+}
+</style>
+<style id="edusambam-unified-footer-fix">
+/* EDUSAMBAM unified footer: same visual language and neutral brand statement across all pages. */
+.edusambam-unified-footer,
+.edusambam-article-footer,
+footer.footer {
+  background: linear-gradient(135deg, #06244a, #0b4ea2) !important;
+  color: #fff !important;
+  border-top: 3px solid #d4a017 !important;
+  box-sizing: border-box;
+}
+.edusambam-footer-statement{margin:.25rem 0 0 !important;color:rgba(255,255,255,.88) !important;font-size:.78rem !important;letter-spacing:.08em !important;text-transform:uppercase !important}
+.edusambam-unified-footer .footer-brand-name,.edusambam-article-footer .footer-brand-name{color:#fff !important}
+</style>
+<style id="edusambam-final-unified-footer">
+/* Final unified footer — same structure, visual language, and approved nav logo on every page. */
+.edusambam-unified-footer{
+  width:100% !important;
+  margin:0 !important;
+  padding:44px 0 0 !important;
+  background:linear-gradient(135deg,#06244a,#0b4ea2) !important;
+  color:#d6e4f2 !important;
+  border-top:4px solid #d4a017 !important;
+  box-sizing:border-box !important;
+  overflow:hidden !important;
+}
+.edusambam-unified-footer .footer-top{
+  width:min(1180px,92%) !important;
+  max-width:1180px !important;
+  margin:0 auto !important;
+  padding:0 0 34px !important;
+  display:grid !important;
+  grid-template-columns:1.5fr repeat(3,1fr) !important;
+  gap:34px !important;
+  box-sizing:border-box !important;
+}
+.edusambam-unified-footer .footer-brand{min-width:0 !important;}
+.edusambam-footer-brand-row{margin:0 0 10px !important;}
+.edusambam-footer-logo-link{
+  display:inline-flex !important;
+  align-items:center !important;
+  gap:12px !important;
+  min-width:0 !important;
+  color:#fff !important;
+  text-decoration:none !important;
+}
+.edusambam-footer-logo{
+  width:48px !important;
+  height:48px !important;
+  min-width:48px !important;
+  flex:0 0 48px !important;
+}
+.edusambam-footer-logo > span{width:13px !important;height:13px !important;min-width:13px !important;min-height:13px !important;}
+.edusambam-footer-logo > .c3,.edusambam-footer-logo > .c6{left:17.5px !important;}
+.edusambam-footer-brand-name{
+  color:#fff !important;
+  font-family:"EB Garamond",Georgia,serif !important;
+  font-size:1.65rem !important;
+  font-weight:600 !important;
+  letter-spacing:.01em !important;
+  line-height:1 !important;
+  white-space:nowrap !important;
+}
+.edusambam-unified-footer .edusambam-footer-statement{
+  margin:0 !important;
+  max-width:360px !important;
+  color:rgba(255,255,255,.88) !important;
+  font-size:.78rem !important;
+  line-height:1.7 !important;
+  letter-spacing:.08em !important;
+  text-transform:uppercase !important;
+}
+.edusambam-unified-footer .footer-col{min-width:0 !important;}
+.edusambam-unified-footer .footer-col h4{
+  margin:0 0 12px !important;
+  color:#fff !important;
+  font-family:"EB Garamond",Georgia,serif !important;
+  font-size:1rem !important;
+  font-weight:600 !important;
+  line-height:1.25 !important;
+}
+.edusambam-unified-footer .footer-col ul{
+  list-style:none !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+.edusambam-unified-footer .footer-col li{margin:0 0 8px !important;padding:0 !important;}
+.edusambam-unified-footer .footer-col a{
+  color:rgba(255,255,255,.68) !important;
+  text-decoration:none !important;
+  font-size:.84rem !important;
+  line-height:1.5 !important;
+  overflow-wrap:anywhere !important;
+}
+.edusambam-unified-footer .footer-col a:hover,
+.edusambam-unified-footer .footer-col a:focus-visible{color:#fff !important;}
+.edusambam-unified-footer .footer-bottom{
+  width:min(1180px,92%) !important;
+  max-width:1180px !important;
+  margin:0 auto !important;
+  padding:18px 0 22px !important;
+  border-top:1px solid rgba(255,255,255,.12) !important;
+  display:flex !important;
+  justify-content:space-between !important;
+  align-items:center !important;
+  gap:20px !important;
+  box-sizing:border-box !important;
+}
+.edusambam-unified-footer .footer-bottom p{
+  margin:0 !important;
+  color:rgba(255,255,255,.55) !important;
+  font-size:.8rem !important;
+  line-height:1.5 !important;
+}
+.edusambam-unified-footer .footer-bottom-links{
+  display:flex !important;
+  flex-wrap:wrap !important;
+  gap:18px !important;
+  list-style:none !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+.edusambam-unified-footer .footer-bottom-links a{
+  color:rgba(255,255,255,.55) !important;
+  font-size:.78rem !important;
+  line-height:1.5 !important;
+  text-decoration:none !important;
+}
+.edusambam-unified-footer .footer-bottom-links a:hover,
+.edusambam-unified-footer .footer-bottom-links a:focus-visible{color:#fff !important;}
+@media(max-width:900px){
+  .edusambam-unified-footer{padding-top:32px !important;}
+  .edusambam-unified-footer .footer-top{grid-template-columns:1fr 1fr !important;gap:28px 22px !important;}
+  .edusambam-unified-footer .footer-brand{grid-column:1/-1 !important;}
+}
+@media(max-width:600px){
+  .edusambam-unified-footer{padding-top:30px !important;}
+  .edusambam-unified-footer .footer-top{width:calc(100% - 28px) !important;grid-template-columns:1fr 1fr !important;gap:26px 20px !important;padding-bottom:28px !important;}
+  .edusambam-unified-footer .footer-bottom{width:calc(100% - 28px) !important;display:block !important;padding:16px 0 20px !important;}
+  .edusambam-unified-footer .footer-bottom-links{margin-top:10px !important;gap:16px !important;}
+  .edusambam-footer-logo{width:44px !important;height:44px !important;min-width:44px !important;flex-basis:44px !important;}
+  .edusambam-footer-logo > span{width:12px !important;height:12px !important;min-width:12px !important;min-height:12px !important;}
+  .edusambam-footer-logo > .c3,.edusambam-footer-logo > .c6{left:16px !important;}
+  .edusambam-footer-brand-name{font-size:1.48rem !important;}
+}
+@media(max-width:430px){
+  .edusambam-unified-footer .footer-top{grid-template-columns:1fr !important;gap:22px !important;}
+  .edusambam-unified-footer .footer-brand{grid-column:auto !important;}
+}
+</style>
+<style id="edusambam-footer-final-alignment">
+/* Final EDUSAMBAM footer consistency pass: identical royal-blue footer and left alignment on every page. */
+.edusambam-unified-footer {
+  background: linear-gradient(135deg,#06244a,#0b4ea2) !important;
+  color:#d6e4f2 !important;
+  text-align:left !important;
+  width:100% !important;
+  box-sizing:border-box !important;
+}
+.edusambam-unified-footer,
+.edusambam-unified-footer *,
+.edusambam-unified-footer h1,
+.edusambam-unified-footer h2,
+.edusambam-unified-footer h3,
+.edusambam-unified-footer h4,
+.edusambam-unified-footer p,
+.edusambam-unified-footer ul,
+.edusambam-unified-footer li,
+.edusambam-unified-footer a,
+.edusambam-unified-footer span {
+  text-align:left !important;
+}
+.edusambam-unified-footer .footer-top,
+.edusambam-unified-footer .footer-brand,
+.edusambam-unified-footer .footer-col,
+.edusambam-unified-footer .footer-bottom {
+  margin-left:0 !important;
+}
+.edusambam-unified-footer .footer-top {
+  margin-right:auto !important;
+}
+.edusambam-unified-footer .edusambam-footer-brand-row {
+  text-align:left !important;
+}
+.edusambam-unified-footer .edusambam-footer-logo-link {
+  justify-content:flex-start !important;
+  text-align:left !important;
+}
+.edusambam-unified-footer .footer-bottom {
+  justify-content:flex-start !important;
+  align-items:flex-start !important;
+  flex-direction:column !important;
+}
+.edusambam-unified-footer .footer-bottom-links {
+  justify-content:flex-start !important;
+  align-items:flex-start !important;
+}
+@media (max-width:600px) {
+  .edusambam-unified-footer .footer-top,
+  .edusambam-unified-footer .footer-bottom {
+    margin-left:0 !important;
+    margin-right:auto !important;
+  }
+}
+</style>
+<style id="edusambam-footer-social-css">.edusambam-footer-social{margin-top:14px}.edusambam-footer-social a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);color:rgba(255,255,255,.85);transition:background .15s,color .15s}.edusambam-footer-social a:hover{background:rgba(255,255,255,.22);color:#fff}</style>
+
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2230995786427221"
      crossorigin="anonymous"></script>
 <meta property="og:title" content="How to Identify Blood Groups | EDUSAMBAM"/>
@@ -84,10 +560,101 @@ footer a{color:var(--gold)}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":["WebPage","LearningResource"],"name":"How to Identify Blood Groups","description":"Test blood with anti-A, anti-B and anti-D, read the clumping, name the blood group and choose safe donors in this free biology activity.","url":"https://edusambam.com/blood-group-identification.html","image":"https://edusambam.com/og-image.jpg","dateModified":"2026-11-01","inLanguage":"en","learningResourceType":"Interactive activity","educationalLevel":"Secondary","about":"Biology","publisher":{"@type":"Organization","name":"EDUSAMBAM","url":"https://edusambam.com"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://edusambam.com/"}, {"@type": "ListItem", "position": 2, "name": "Interactive Activities", "item": "https://edusambam.com/#interactive-activities"}, {"@type": "ListItem", "position": 3, "name": "How to Identify Blood Groups", "item": "https://edusambam.com/blood-group-identification.html"}]}</script>
 <meta name="twitter:card" content="summary_large_image"/>
+<style id="edusambam-laptop-nav-fix">
+/* EDUSAMBAM menu on laptops and desktops. Tagline stays visible on every screen.
+   up to 1100px: each page keeps its own phone/tablet rules (not touched here).
+   1101-1365px : phone-style menu button + tagline (not enough room for 15 links + tagline).
+   1366px+     : full menu with the tagline beside the logo; menu text grows as the screen grows. */
+@media (min-width:1101px) and (max-width:1365px){
+body{padding-top:68px !important}
+.top-bar{display:none !important}
+.edusambam-nav{position:fixed !important;top:0 !important;left:0 !important;right:0 !important;width:100% !important;min-height:68px !important;padding:8px 14px !important}
+.edusambam-brand-name{font-size:1.42rem !important}
+.edusambam-brand-subtitle{font-size:.52rem !important;letter-spacing:.06em !important}
+.edusambam-search-btn{margin-left:auto !important}
+.edusambam-nav-links{display:none !important}
+.edusambam-menu-btn{display:inline-flex !important}
+}
+@media (min-width:1366px){
+.edusambam-brand{flex:0 0 auto !important;min-width:0 !important}
+.edusambam-brand-copy{display:flex !important;overflow:visible !important;min-width:0 !important}
+.edusambam-brand-subtitle{display:block !important;white-space:normal !important;overflow:visible !important;width:176px !important;max-width:176px !important;font-size:.56rem !important;line-height:1.3 !important;letter-spacing:.06em !important;margin-top:0 !important}
+.edusambam-nav-inner{gap:16px !important}
+.edusambam-nav-links{gap:8px !important;flex:0 1 auto !important;min-width:0 !important}
+.edusambam-nav-links a{font-size:12.5px !important;padding:8px 3px !important}
+.edusambam-search-btn{flex:0 0 auto !important}
+}
+@media (min-width:1480px){
+.edusambam-nav-links{gap:10px !important}
+.edusambam-nav-links a{font-size:13.2px !important}
+}
+@media (min-width:1600px){
+.edusambam-nav-inner{max-width:1560px !important}
+.edusambam-nav-links{gap:14px !important}
+.edusambam-nav-links a{font-size:14.4px !important;padding:8px 5px !important}
+}
+</style>
+<style id="edusambam-logo-circle">
+/* Round EDUSAMBAM logo in a square box (never squeezed), and the tagline wraps instead of being cut off on small screens. */
+nav img.edusambam-brand-mark{width:52px !important;height:52px !important;min-width:52px !important;max-width:none !important;flex:0 0 52px !important;object-fit:contain !important;background:none !important}
+footer img.edusambam-footer-logo{width:64px !important;height:64px !important;min-width:64px !important;max-width:none !important;object-fit:contain !important}
+@media (max-width:900px){nav img.edusambam-brand-mark{width:46px !important;height:46px !important;min-width:46px !important;flex-basis:46px !important}footer img.edusambam-footer-logo{width:56px !important;height:56px !important;min-width:56px !important}}
+@media (max-width:480px){nav img.edusambam-brand-mark{width:44px !important;height:44px !important;min-width:44px !important;flex-basis:44px !important}}
+@media (max-width:1100px){
+.edusambam-brand-subtitle{white-space:normal !important;overflow:visible !important;text-overflow:clip !important;max-width:none !important;word-break:normal !important}
+.edusambam-brand-copy{overflow:visible !important;min-width:0 !important}
+.edusambam-brand{flex:0 1 auto !important;min-width:0 !important}
+.edusambam-nav-inner{min-width:0 !important}
+}
+</style>
+<style id="edusambam-footer-gutter-fix">
+/* Footer content centred on laptops and desktops, with an even gutter on phones (text left-aligned). */
+.edusambam-unified-footer .footer-top,
+.edusambam-unified-footer .footer-bottom{width:min(1180px,calc(100% - 56px)) !important;max-width:1180px !important;margin-left:auto !important;margin-right:auto !important}
+@media (max-width:600px){
+.edusambam-unified-footer .footer-top,
+.edusambam-unified-footer .footer-bottom{width:calc(100% - 28px) !important;margin-left:auto !important;margin-right:auto !important;padding-left:0 !important;padding-right:0 !important}
+}
+</style>
 </head>
-<body>
+<body id="top">
+<div class="edu-chrome">
+<!-- TOP BAR -->
+<div class="top-bar">
+<p>Established 2026  ·  Free Educational Resources for All</p>
+<ul class="top-bar-links">
+<li><a href="contact.html">Contact</a></li><li><a href="about.html">About</a></li><li><a href="mailto:info.edusambam@gmail.com?subject=Article%20Submission">Write for Us</a></li>
+</ul>
+</div>
+<!-- NAV -->
+<nav aria-label="Primary navigation" class="edusambam-nav">
+<div class="edusambam-nav-inner">
+<a aria-label="EDUSAMBAM home" class="edusambam-brand" href="index.html">
+<img alt="EDUSAMBAM" class="edusambam-brand-mark" src="https://edusambam.com/logo-icon-full.png" style="width:auto;height:56px;max-width:220px;object-fit:contain;background:none;border-radius:0;flex-basis:auto;"/>
+<span class="edusambam-brand-copy">
+<span class="edusambam-brand-subtitle">AN EDUCATIONAL RESOURCE AND ASSESSMENT PLATFORM</span>
+</span>
+</a>
+<ul class="edusambam-nav-links"><li><a href="index.html#gateway">Gateway</a></li><li><a href="index.html#subject-english">English Language</a></li><li><a href="index.html#english-o-level">O' Levels English</a></li><li><a href="index.html#ielts-arena">IELTS Practice</a></li><li><a href="index.html#subject-gk">GK</a></li><li><a href="index.html#subject-physics">Physics</a></li><li><a href="index.html#subject-maths">Maths</a></li><li><a href="index.html#subject-chemistry">Chemistry</a></li><li><a href="index.html#subject-biology">Biology</a></li><li><a href="index.html#subject-computer">Computer</a></li><li><a href="index.html#subject-ai">AI</a></li><li><a href="index.html#subject-optometry">Optometry</a></li><li><a href="index.html#subject-nutrition">Nutrition</a></li><li><a href="index.html#subject-eq-iq">IQ &amp; EQ</a></li><li><a href="index.html#resources">Resources</a></li></ul>
+<button aria-label="Search" class="edusambam-search-btn" title="Search" type="button">⌕</button>
+<button aria-expanded="false" aria-label="Open menu" class="edusambam-menu-btn" title="Menu" type="button">☰</button>
+</div>
+</nav>
+<div aria-label="Mobile navigation" class="edusambam-mobile-menu">
+<ul><li><a href="index.html#gateway">Gateway</a></li><li><a href="index.html#subject-english">English Language</a></li><li><a href="index.html#english-o-level">O' Levels English</a></li><li><a href="index.html#ielts-arena">IELTS Practice</a></li><li><a href="index.html#subject-gk">GK</a></li><li><a href="index.html#subject-physics">Physics</a></li><li><a href="index.html#subject-maths">Maths</a></li><li><a href="index.html#subject-chemistry">Chemistry</a></li><li><a href="index.html#subject-biology">Biology</a></li><li><a href="index.html#subject-computer">Computer</a></li><li><a href="index.html#subject-ai">AI</a></li><li><a href="index.html#subject-optometry">Optometry</a></li><li><a href="index.html#subject-nutrition">Nutrition</a></li><li><a href="index.html#subject-eq-iq">IQ &amp; EQ ARENA</a></li><li><a href="index.html#subject-career-study-skills">Career &amp; Study Skills</a></li><li><a href="index.html#spelling-bee-arena">SPELLING BEE ARENA</a></li><li><a href="index.html#english-vocabulary-amp-word-skills">Vocabulary Building</a></li><li><a href="index.html#resources">Downloadable Resources</a></li><li class="edusambam-menu-extra"><a href="index.html#subject-assessment">Assessment Arena</a></li><li class="edusambam-menu-extra"><a href="index.html#interactive-activities">Interactive Activities</a></li><li class="edusambam-menu-extra"><a href="about.html">About EDUSAMBAM</a></li><li class="edusambam-menu-extra"><a href="index.html#mission">Mission</a></li><li class="edusambam-menu-extra"><a href="index.html#team">Team</a></li><li class="edusambam-menu-extra"><a href="contact.html">Contact</a></li><li class="edusambam-menu-extra"><a href="privacy-policy.html">Privacy Policy</a></li></ul>
+</div>
+<div aria-label="Site search" class="edusambam-search-panel">
+<div class="edusambam-search-wrap">
+<input aria-label="Search EDUSAMBAM" class="edusambam-search-input" placeholder="Search EDUSAMBAM…" type="search"/>
+<div class="edusambam-search-results"></div>
+</div>
+</div>
+</div>
+<div class="edu-app">
 <main>
-<a aria-label="EDUSAMBAM home" href="index.html" style="display:inline-block;line-height:0"><img alt="EDUSAMBAM" src="logo-icon-full-white.png" style="height:52px;width:auto;max-width:100%;display:block"/></a>
+<div class="breadcrumb"><a href="/">Home</a> &nbsp;/&nbsp; <a href="/#interactive-activities">Interactive Activities</a> &nbsp;/&nbsp; How to Identify Blood Groups</div>
+
+<a aria-label="EDUSAMBAM home" href="index.html" style="display:inline-block;line-height:0"><img alt="EDUSAMBAM" src="https://edusambam.com/logo-icon-full-white.png" style="height:52px;width:auto;max-width:100%;display:block"/></a>
 <p class="brand" style="margin-top:8px">Biology</p>
 <h1>How to Identify Blood Groups</h1>
 <p>Everyone belongs to one of four main blood groups, <b>A, B, AB or O</b>, and is also <b>Rh positive (+)</b> or <b>Rh negative (−)</b>. Together these make eight blood types. A group is decided by <b>antigens</b>, which are markers on the surface of red blood cells.</p>
@@ -147,7 +714,7 @@ footer a{color:var(--gold)}
 <p class="lg">Related reading: <a href="human-digestive-and-circulatory-systems.html" style="color:#c9a24b">Human Digestive and Circulatory Systems</a> &middot; <a href="index.html#biology-interactive-practice" style="color:#c9a24b">More Biology activities</a></p>
 <p class="upd">Last updated: November 2026 &middot; EDUSAMBAM Editorial Team</p>
 </section>
-<footer>More free biology resources at <a href="https://edusambam.com">edusambam.com</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy-policy.html">Privacy Policy</a></footer>
+
 </main>
 
 <script>
@@ -285,5 +852,131 @@ function render(){
 }
 render();
 </script>
+</div>
+<div class="edu-chrome">
+<script id="edusambam-unified-nav-js">
+(function(){
+  let pages=[];fetch('nav-search-index.json').then(r=>r.json()).then(d=>{pages=d;});
+  function closeAll(except){
+    document.querySelectorAll('.edusambam-mobile-menu,.edusambam-search-panel').forEach(el=>{
+      if(el!==except) el.classList.remove('open');
+    });
+    const b=document.querySelector('.edusambam-menu-btn');
+    if(b){
+      const isOpen=!!document.querySelector('.edusambam-mobile-menu')?.classList.contains('open');
+      b.classList.toggle('is-open',isOpen);
+      b.setAttribute('aria-expanded', String(isOpen));
+      b.setAttribute('aria-label',isOpen?'Close menu':'Open menu');
+      b.setAttribute('title',isOpen?'Close menu':'Menu');
+    }
+  }
+  function setup(){
+    const menu=document.querySelector('.edusambam-mobile-menu');
+    const mb=document.querySelector('.edusambam-menu-btn');
+    const sb=document.querySelector('.edusambam-search-btn');
+    const panel=document.querySelector('.edusambam-search-panel');
+    const input=document.querySelector('.edusambam-search-input');
+    const results=document.querySelector('.edusambam-search-results');
+    if(mb && menu){
+      mb.addEventListener('click',()=>{
+        const open=menu.classList.toggle('open'); closeAll(open?menu:null);
+        mb.classList.toggle('is-open',open);
+        mb.setAttribute('aria-expanded',String(open));
+        mb.setAttribute('aria-label',open?'Close menu':'Open menu');
+        mb.setAttribute('title',open?'Close menu':'Menu');
+        if(open) panel?.classList.remove('open');
+      });
+      menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+        menu.classList.remove('open');
+        mb.classList.remove('is-open');
+        mb.setAttribute('aria-expanded','false');
+        mb.setAttribute('aria-label','Open menu');
+        mb.setAttribute('title','Menu');
+      }));
+    }
+    if(sb && panel){
+      sb.addEventListener('click',()=>{
+        const open=panel.classList.toggle('open'); closeAll(open?panel:null);
+        if(open) setTimeout(()=>input?.focus(),30);
+      });
+    }
+    if(input && results){
+      const norm=s=>(' '+String(s||'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ')+' ');
+      const stop={and:1,the:1,of:1,a:1,an:1,to:1,in:1,is:1,for:1};
+      const render=()=>{
+        const q=input.value.trim().toLowerCase();
+        let words=norm(q).trim().split(' ').filter(Boolean);
+        const sig=words.filter(w=>!stop[w]); if(sig.length) words=sig;
+        let hits=[];
+        if(q&&words.length){
+          const forms=w=>{const f=[w]; if(w.length>3&&w.endsWith('s')) f.push(w.slice(0,-1)); if(w.length>4&&w.endsWith('es')) f.push(w.slice(0,-2)); if(w.length>5&&w.endsWith('ing')) f.push(w.slice(0,-3)); if(w.length>4&&w.endsWith('ed')) f.push(w.slice(0,-2)); return f;};
+          const scored=[];
+          pages.forEach(x=>{
+            const t=norm(x.title), m=norm(String(x.url||'').replace(/[-_.]/g,' ')+' '+(x.s||'')+' '+(x.k||''));
+            let sc=0, ok=true;
+            for(const w of words){
+              const f=forms(w);
+              if(f.some(v=>t.includes(' '+v))) sc+=3;
+              else if(f.some(v=>m.includes(' '+v))) sc+=1;
+              else { ok=false; break; }
+            }
+            if(ok) scored.push([sc,x]);
+          });
+          scored.sort((a,b)=>b[0]-a[0]);
+          hits=scored.map(z=>z[1]);
+          if(!hits.length) hits=pages.filter(x=>(x.title+' '+x.url).toLowerCase().includes(q));
+          hits=hits.slice(0,30);
+        }
+        results.innerHTML=hits.map(x=>'<a href="'+x.url.replace(/"/g,'&quot;')+'">'+
+          x.title.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</a>').join('') ||
+          (q?'<div style="padding:10px;color:#64748b">No matching pages found.</div>':'');
+      };
+      input.addEventListener('input',render);
+    }
+    document.addEventListener('keydown',e=>{
+      if(e.key==='Escape') closeAll(null);
+    });
+    document.addEventListener('click',e=>{
+      if(!e.target.closest('.edusambam-nav') && !e.target.closest('.edusambam-mobile-menu') && !e.target.closest('.edusambam-search-panel')) closeAll(null);
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',setup); else setup();
+})();
+</script>
+<footer aria-label="EDUSAMBAM site footer" class="edusambam-unified-footer">
+<div class="footer-top">
+<div class="footer-brand">
+<div class="edusambam-footer-brand-row">
+<a aria-label="EDUSAMBAM home" class="edusambam-footer-logo-link" href="index.html">
+<img alt="EDUSAMBAM" class="edusambam-brand-mark edusambam-footer-logo" src="https://edusambam.com/logo-icon-full-white.png" style="width:auto;height:64px;max-width:240px;object-fit:contain;background:none;border-radius:0;"/>
+</a>
+</div>
+<p class="edusambam-footer-statement">AN EDUCATIONAL RESOURCE AND ASSESSMENT PLATFORM</p>
+<div class="edusambam-footer-social"><a aria-label="EDUSAMBAM on Facebook" href="https://www.facebook.com/edusambam" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.51 1.49-3.9 3.77-3.9 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg></a><a aria-label="EDUSAMBAM on YouTube" href="https://youtube.com/@edusambam" rel="noopener noreferrer" target="_blank"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div>
+</div>
+<div class="footer-col"><h4>Learning Areas</h4><ul><li><a href="index.html#subject-english">English Language</a></li><li><a href="index.html#english-o-level">O' Levels English</a></li><li><a href="index.html#ielts-arena">IELTS Practice</a></li><li><a href="index.html#subject-gk">GK</a></li><li><a href="index.html#subject-physics">Physics</a></li><li><a href="index.html#subject-maths">Maths</a></li><li><a href="index.html#subject-chemistry">Chemistry</a></li><li><a href="index.html#subject-biology">Biology</a></li><li><a href="index.html#subject-computer">Computer</a></li><li><a href="index.html#subject-ai">AI</a></li><li><a href="index.html#subject-optometry">Optometry</a></li><li><a href="index.html#subject-nutrition">Nutrition</a></li><li><a href="index.html#subject-eq-iq">IQ &amp; EQ ARENA</a></li><li><a href="index.html#subject-career-study-skills">Career &amp; Study Skills</a></li><li><a href="index.html#spelling-bee-arena">SPELLING BEE ARENA</a></li><li><a href="index.html#english-vocabulary-amp-word-skills">Vocabulary Building</a></li></ul></div>
+<div class="footer-col"><h4>Practice &amp; Assessment</h4><ul>
+<li><a href="index.html#interactive-activities">Interactive Activities</a></li>
+<li><a href="assessment-arena.html">Assessment Arena</a></li>
+<li><a href="index.html#resources">Downloadable Resources</a></li>
+</ul></div>
+<div class="footer-col"><h4>About EDUSAMBAM</h4><ul>
+<li><a href="index.html#mission">Our Mission</a></li>
+<li><a href="index.html#team">The Team</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+<li><a href="mailto:feedback.edusambam@gmail.com?subject=EDUSAMBAM%20Feedback">Give Feedback</a></li>
+<li><a href="mailto:info.edusambam@gmail.com?subject=Article%20Submission">Write for Us</a></li>
+<li><a href="about.html">About EDUSAMBAM</a></li>
+<li><a href="privacy-policy.html">Privacy Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom"><p>© 2026 EDUSAMBAM · Learning resources, practice and assessment.</p><ul class="footer-bottom-links">
+<li><a href="#top">Back to Top</a></li>
+<li><a href="index.html#mission">Mission</a></li>
+<li><a href="index.html#team">Team</a></li>
+<li><a href="index.html#resources">Downloadable Resources</a></li>
+</ul></div>
+</footer>
+</div>
 </body>
 </html>
